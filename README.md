@@ -3,8 +3,18 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=InatanayaXSk&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=InatanayaXSk&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" height="150" alt="Top languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=InatanayaXSk&show_icons=true&theme=dracula&hide_border=false"
+    height="180"
+    alt="GitHub Stats"
+  />
+
+<img
+ src="https://github-readme-stats.vercel.app/api/top-langs/?username=InatanayaXSk&layout=compact&langs_count=6&theme=dracula&hide_border=false"
+ height="180"
+ alt="Top Languages"
+/>
+
 </div>
 
 ###
@@ -38,7 +48,7 @@
 
 #### 🚀 Featured Projects
 
-* **[NyayaSahaya](https://github.com/InatanayaXSk)** — AI legal assistant designed to provide fast and accessible answers to everyday legal queries. *(Python, AI)*
+* **NyayaSahaya** — AI legal assistant designed to provide fast and accessible answers to everyday legal queries. *(Python, AI)*
 * **Rozgaar** — **2nd Prize Winner** at the ACM GenAI Hackathon (29 Nov 2024). *(Python, GenAI)*
 * **Inventory Management System using ML** — ML-powered inventory intelligence for analyzing and managing inventory data. *(Python, ML, Jupyter)*
 * **Network Traffic Anomaly Detection** — Machine-learning-based security analytics for detecting anomalous network traffic. *(Python, ML)*
@@ -69,6 +79,7 @@
   <a href="mailto:sukrkrishna@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
   </a>
+
   <a href="https://github.com/InatanayaXSk">
     <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="GitHub" />
   </a>
@@ -78,4 +89,8 @@
 
 <br clear="both">
 
-<img src="https://i.pinimg.com/736x/db/07/1b/db071b823508371d69de8e32ead9d8d4.jpg" alt="Maxx" style="width:200px; height:auto;">
+<img
+src="https://i.pinimg.com/736x/db/07/1b/db071b823508371d69de8e32ead9d8d4.jpg"
+alt="Maxx"
+width="200"
+/>
